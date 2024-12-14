@@ -1,1 +1,1 @@
-模組包
+[模組包](https://www.mediafire.com/file/ov8r66ua30fv2dr/lanmodpack_1.0.0.mrpack/file)
